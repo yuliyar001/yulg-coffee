@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STREET ZINE - YULG COFFEE</title>
+    <meta name="description" content="Kumpulan artikel edukasi kopi, tips nyaman kerja dari kafe (WFC), dan wawasan seputar industri kopi dari YULG Coffee.">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23CCFF00'><path d='M2 21h18v-2H2v2zm3-4h10c2.76 0 5-2.24 5-5V7c0-.55-.45-1-1-1h-1V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v10c0 2.21 1.79 4 4 4zm14-8h-1V8h1v3zM5 5h9v10H5V5z'/></svg>">
+
+    <!-- Google Fonts: Permanent Marker, Space Grotesk, Bebas Neue -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Permanent+Marker&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        street: {
+                            950: '#0A0A0C',
+                            900: '#111114',
+                            850: '#17171C',
+                            800: '#202026',
+                            700: '#2D2D36',
+                            600: '#42424E',
+                            400: '#7B7B8D',
+                            200: '#C2C2CE',
+                        },
+                        volt: '#D4FF00',
+                        chalk: '#F4F4F6',
+                    },
+                    fontFamily: {
+                        sans: ['"Space Grotesk"', '"Plus Jakarta Sans"', 'sans-serif'],
+                        graffiti: ['"Permanent Marker"', 'cursive'],
+                        impact: ['"Bebas Neue"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-street-950 text-chalk font-sans antialiased selection:bg-volt selection:text-street-950">
+
+    <!-- HEADER & NAVIGATION -->
+    <header class="sticky top-0 z-40 bg-street-950/90 backdrop-blur-md border-b border-street-800">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+            <div class="flex items-center justify-between h-20">
+                <a href="index.html" class="flex items-center gap-3 group">
+                    <span class="w-10 h-10 rounded-lg bg-volt text-street-950 font-impact text-2xl flex items-center justify-center transform -rotate-3 group-hover:rotate-0 transition duration-300">
+                        Y
+                    </span>
+                    <div class="flex flex-col">
+                        <div class="flex items-center gap-1.5">
+                            <span class="font-impact text-2xl tracking-wider text-white">YULG</span>
+                            <span class="font-graffiti text-volt text-sm -rotate-3 inline-block">COFFEE</span>
+                        </div>
+                        <span class="text-[9px] uppercase tracking-[0.25em] text-street-400 font-mono -mt-1">
+                            STREET CULTURE • 2026
+                        </span>
+                    </div>
+                </a>
+
+                <nav class="hidden md:flex items-center gap-7 text-xs font-mono tracking-wider uppercase">
+                    <a href="index.html" class="text-street-400 hover:text-white transition">HOME</a>
+                    <a href="about.html" class="text-street-400 hover:text-white transition">ABOUT</a>
+                    <a href="menu.html" class="text-street-400 hover:text-white transition">MENU</a>
+                    <a href="blog.html" class="text-volt font-bold">ZINE</a>
+                    <a href="kemitraan.html" class="text-street-400 hover:text-white transition">FRANCHISE</a>
+                    <a href="kontak.html" class="text-street-400 hover:text-white transition">SPOT</a>
+                </nav>
+
+                <div class="flex items-center gap-3">
+                    <a href="menu.html" class="bg-volt hover:bg-white text-street-950 font-mono font-bold px-4 py-2 rounded text-xs uppercase transition">
+                        ORDER NOW
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO HEADER -->
+    <section class="py-14 sm:py-16 border-b border-street-800 bg-street-900/40 relative">
+        <div class="max-w-3xl mx-auto px-5 text-center">
+            <span class="text-xs font-mono text-volt uppercase tracking-widest">STREET EDITORIAL</span>
+            <h1 class="font-impact text-4xl sm:text-6xl text-white uppercase tracking-wider mt-2 mb-3">
+                YULG COFFEE - STREET ZINE
+            </h1>
+            <p class="text-street-400 text-sm sm:text-base font-sans max-w-lg mx-auto leading-relaxed">
+                Cerita dari barista, panduan menyeduh, tips kerja dari kafe (WFC), dan kultur jalanan seputar dunia kopi.
+            </p>
+
+            <div class="mt-6 max-w-sm mx-auto relative font-mono text-xs">
+                <i data-lucide="search" class="w-4 h-4 text-street-400 absolute left-3.5 top-3"></i>
+                <input type="text" id="articleSearch" placeholder="Cari artikel, tips WFC, resep..." class="w-full pl-10 pr-4 py-2.5 rounded-lg border border-street-700 bg-street-950 text-white placeholder-street-500 focus:outline-none focus:border-volt">
+            </div>
+        </div>
+    </section>
+
+    <!-- MAIN ARTICLES CONTAINER -->
+    <main class="max-w-7xl mx-auto px-5 sm:px-8 py-12">
+        
+        <!-- Filter Tabs -->
+        <div class="flex items-center gap-2 overflow-x-auto pb-3 mb-10 font-mono text-xs uppercase" id="blogFilters">
+            <button class="filter-tab active px-4 py-2 rounded font-bold bg-volt text-street-950 transition" data-category="all">
+                ALL ZINES
+            </button>
+            <button class="filter-tab px-4 py-2 rounded font-bold bg-street-900 text-street-300 border border-street-700 hover:border-volt hover:text-white transition" data-category="kopi">
+                ☕ COFFEE KNOWLEDGE
+            </button>
+            <button class="filter-tab px-4 py-2 rounded font-bold bg-street-900 text-street-300 border border-street-700 hover:border-volt hover:text-white transition" data-category="wfc">
+                💻 WFC HACKS
+            </button>
+            <button class="filter-tab px-4 py-2 rounded font-bold bg-street-900 text-street-300 border border-street-700 hover:border-volt hover:text-white transition" data-category="pastry">
+                🥐 BAKES & PASTRIES
+            </button>
+            <button class="filter-tab px-4 py-2 rounded font-bold bg-street-900 text-street-300 border border-street-700 hover:border-volt hover:text-white transition" data-category="bisnis">
+                💼 FRANCHISE SCENE
+            </button>
+        </div>
+
+        <!-- Articles Grid -->
+        <div id="articlesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+    </main>
+
+    <!-- ARTICLE READER MODAL (Dark Urban Mode) -->
+    <div id="articleModal" class="fixed inset-0 z-50 bg-black/85 backdrop-blur-md hidden items-center justify-center p-4">
+        <div class="bg-street-900 border border-street-700 rounded-2xl max-w-xl w-full max-h-[85vh] overflow-y-auto shadow-2xl flex flex-col relative p-6 sm:p-8">
+            <button id="closeArticleModal" class="absolute top-5 right-5 text-street-400 hover:text-white p-1">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+            
+            <div class="space-y-4">
+                <span id="modalCategory" class="text-xs font-mono uppercase tracking-wider text-volt block"></span>
+                <h2 id="modalTitle" class="font-impact text-3xl sm:text-4xl text-white uppercase leading-tight tracking-wide"></h2>
+                <div class="text-xs font-mono text-street-400 pb-4 border-b border-street-800">
+                    <span id="modalDate"></span> • YULG CREW
+                </div>
+                <div id="modalBody" class="text-street-300 text-sm leading-relaxed space-y-3 font-sans"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="bg-street-950 text-street-400 pt-16 pb-12 border-t border-street-800 font-mono text-xs mt-20">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 text-center sm:text-left sm:flex sm:justify-between items-center text-street-500">
+            <p>&copy; 2026 YULG COFFEE • ALL RIGHTS RESERVED.</p>
+            <div class="mt-3 sm:mt-0 flex justify-center sm:justify-start gap-4 text-street-400">
+                <a href="index.html" class="hover:text-white">Home</a>
+                <a href="about.html" class="hover:text-white">About</a>
+                <a href="menu.html" class="hover:text-white">Menu</a>
+                <a href="blog.html" class="hover:text-white">Zine</a>
+                <a href="kontak.html" class="hover:text-white">Spot</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPT -->
+    <script>
+        const articles = [
+            {
+                id: 1,
+                title: "MENIKMATI SENJA DENGAN SECANGKIR SIGNATURE COFFEE",
+                category: "kopi",
+                categoryLabel: "COFFEE KNOWLEDGE",
+                date: "01 NOV 2026",
+                image: "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80",
+                snippet: "Waktu senja adalah momen magis untuk melepaskan kepenatan rutinitas harian. Perpaduan aroma biji kopi pilihan dan alunan musik santai mampu reset pikiran.",
+                content: `
+                    <p>Setelah berjam-jam berkutat di depan layar laptop atau menyelesaikan kesibukan kerja jalanan, waktu sore menjelang malam adalah momen transisi paling penting bagi kesehatan mental kita.</p>
+                    <p>Di <b>YULG Coffee</b>, kami meracik Signature Coffee dengan takaran espresso seimbang dan sentuhan rasa manis alami karamel aren yang tidak berlebihan.</p>
+                    <p>Cobalah menyempatkan diri duduk di area dekat jendela, memesan secangkir kopi hangat atau dingin, dan biarkan diri Anda beristirahat sejenak sebelum kembali ke rumah.</p>
+                `
+            },
+            {
+                id: 2,
+                title: "TIPS NYAMAN KERJA DARI KAFE (WORK FROM CAFE) YANG PRODUKTIF",
+                category: "wfc",
+                categoryLabel: "WFC HACKS",
+                date: "01 NOV 2026",
+                image: "https://images.unsplash.com/photo-1517256064527-09c73fc73e38?auto=format&fit=crop&w=800&q=80",
+                snippet: "Kerja dari kafe bukan sekadar tren gaya hidup, melainkan cara ampuh mengusir kejenuhan. Inilah tips memilih spot meja, menjaga konsentrasi, dan memilih kopi yang tepat.",
+                content: `
+                    <p>Bagi freelancer, mahasiswa tingkat akhir, maupun pekerja remote, suasana kafe seringkali memicu inspirasi yang mandek di meja kamar.</p>
+                    <p><b>1. Pilih Meja Dekat Stopkontak:</b> Di YULG Coffee, hampir seluruh meja indoor telah dilengkapi colokan listrik agar laptop Anda tetap siaga sepanjang hari.</p>
+                    <p><b>2. Manfaatkan WiFi Kecepatan Tinggi:</b> Koneksi stabil 100 Mbps kami memastikan panggilan video Google Meet berjalan mulus tanpa buffering.</p>
+                    <p><b>3. Padukan Americano & Air Putih:</b> Menjaga hidrasi sangat penting saat bekerja berjam-jam. Americano memberikan fokus tanpa kantuk, didukung air putih agar tenggorokan tetap segar.</p>
+                `
+            },
+            {
+                id: 3,
+                title: "MENGAPA BIJI KOPI SPECIALTY ADALAH KUNCI UTAMA",
+                category: "kopi",
+                categoryLabel: "COFFEE KNOWLEDGE",
+                date: "01 NOV 2026",
+                image: "https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=800&q=80",
+                snippet: "Dari pemetikan buah ceri kopi matang di lereng pegunungan hingga tahapan roasting presisi, inilah perjalanan panjang di balik secangkir rasa istimewa.",
+                content: `
+                    <p>Secangkir kopi yang nikmat tidak pernah lahir secara kebetulan. Semua bermula dari tanah tempat pohon kopi bertumbuh.</p>
+                    <p>Kami hanya menggunakan 100% biji Arabica pilihan yang dipetik tangan saat berwarna merah ranum. Biji-biji ini kemudian disortir ketat guna memisahkan cacat fisik.</p>
+                    <p>Dalam proses roasting, roaster kami menerapkan medium-dark roast khusus yang mempertahankan keunikan rasa bawaan daerah asal biji kopi sekaligus memunculkan kepekatan rasa cokelat karamel.</p>
+                `
+            },
+            {
+                id: 4,
+                title: "RAHASIA DI BALIK KELEZATAN ARTISAN CHOCO CROISSANT",
+                category: "pastry",
+                categoryLabel: "BAKES & PASTRIES",
+                date: "01 NOV 2026",
+                image: "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=80",
+                snippet: "Lapisan pastry renyah dengan aroma mentega murni dan lelehan cokelat di setiap suapan. Teman setia secangkir kopi panasmu.",
+                content: `
+                    <p>Membuat croissant yang sempurna membutuhkan kesabaran, teknik pelipatan adonan yang presisi, dan suhu ruang yang terkontrol ketat.</p>
+                    <p>Setiap pagi sebelum kedai dibuka, baker kami memanggang fresh croissant menggunakan mentega murni berkualitas tinggi. Hal inilah yang menghasilkan tekstur berlapis renyah di luar namun tetap lembut di dalam.</p>
+                    <p>Dipadukan dengan dark chocolate batangan yang meleleh sempurna saat dipanaskan, hidangan ini adalah pasangan paling serasi untuk mendampingi Cappuccino Anda.</p>
+                `
+            },
+            {
+                id: 5,
+                title: "PELUANG BISNIS MENJANJIKAN MELALUI KEMITRAAN FRANCHISE",
+                category: "bisnis",
+                categoryLabel: "FRANCHISE SCENE",
+                date: "01 NOV 2026",
+                image: "https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=800&q=80",
+                snippet: "Industri kedai kopi terus bertumbuh pesat. Pelajari bagaimana sistem kemitraan YULG Coffee dirancang untuk memudahkan wirausahawan.",
+                content: `
+                    <p>Bisnis kedai kopi bukan sekadar tren sesaat, melainkan sudah menjadi bagian gaya hidup masyarakat perkotaan.</p>
+                    <p>Program kemitraan YULG Coffee hadir dengan model bisnis yang teruji: pengadaan mesin espresso komersial berkualitas, pelatihan barista bersertifikat, dan pasokan bahan baku berkala.</p>
+                    <p>Mitra tidak perlu pusing meriset resep atau membangun brand dari nol. Dengan estimasi ROI terukur, Anda dapat segera memiliki kedai kopi yang ramai dikunjungi penikmat kopi lokal.</p>
+                `
+            },
+            {
+                id: 6,
+                title: "PANDUAN MENYEDUH MANUAL BREW V60 DI RUMAH UNTUK PEMULA",
+                category: "kopi",
+                categoryLabel: "COFFEE KNOWLEDGE",
+                date: "05 NOV 2026",
+                image: "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=800&q=80",
+                snippet: "Ingin menikmati kopi seduhan tangan sendiri di rumah? Ketahui rasio air, suhu, dan teknik menuang sederhana.",
+                content: `
+                    <p>Menyeduh kopi manual dengan metode pour-over V60 adalah ritual pagi yang sangat menyenangkan.</p>
+                    <p><b>Rasio Dasar:</b> Gunakan rasio 1:15 (misalnya 15 gram bubuk kopi dengan 225 ml air panas bersuhu 90-93 derajat Celsius).</p>
+                    <p><b>Tahap Blooming:</b> Tuang 40 ml air pertama dan diamkan selama 30-40 detik. Biarkan gas CO2 keluar sehingga seluruh keharuman kopi dapat terekstraksi maksimal pada tuangan berikutnya.</p>
+                `
+            }
+        ];
+
+        let activeFilter = 'all';
+        let searchQuery = '';
+
+        const grid = document.getElementById('articlesGrid');
+        const searchInput = document.getElementById('articleSearch');
+        const filterButtons = document.querySelectorAll('.filter-tab');
+
+        function renderArticles() {
+            grid.innerHTML = '';
+            const filtered = articles.filter(a => {
+                const matchCat = activeFilter === 'all' || a.category === activeFilter;
+                const matchSearch = a.title.toLowerCase().includes(searchQuery.toLowerCase()) || 
+                                    a.snippet.toLowerCase().includes(searchQuery.toLowerCase());
+                return matchCat && matchSearch;
+            });
+
+            if (filtered.length === 0) {
+                grid.innerHTML = `<div class="col-span-3 text-center py-16 text-xs text-street-500 font-mono">TIDAK ADA ARTIKEL YANG DITEMUKAN.</div>`;
+                return;
+            }
+
+            filtered.forEach(art => {
+                const card = document.createElement('article');
+                card.className = "bg-street-900 border border-street-800 rounded-xl overflow-hidden group cursor-pointer hover:border-volt transition";
+                card.onclick = () => openModal(art.id);
+                card.innerHTML = `
+                    <div class="h-48 overflow-hidden bg-street-950">
+                        <img src="${art.image}" alt="${art.title}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="p-5 space-y-2">
+                        <span class="text-[10px] font-mono text-volt uppercase block">${art.date} • ${art.categoryLabel}</span>
+                        <h3 class="font-impact text-2xl text-white tracking-wide group-hover:text-volt transition leading-tight">
+                            ${art.title}
+                        </h3>
+                        <p class="text-xs text-street-400 font-sans leading-relaxed line-clamp-2">
+                            ${art.snippet}
+                        </p>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+            lucide.createIcons();
+        }
+
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterButtons.forEach(b => {
+                    b.classList.remove('bg-volt', 'text-street-950');
+                    b.classList.add('bg-street-900', 'text-street-300');
+                });
+                btn.classList.add('bg-volt', 'text-street-950');
+                btn.classList.remove('bg-street-900', 'text-street-300');
+                activeFilter = btn.getAttribute('data-category');
+                renderArticles();
+            });
+        });
+
+        searchInput.addEventListener('input', (e) => {
+            searchQuery = e.target.value;
+            renderArticles();
+        });
+
+        const modal = document.getElementById('articleModal');
+        const modalCat = document.getElementById('modalCategory');
+        const modalTitle = document.getElementById('modalTitle');
+        const modalDate = document.getElementById('modalDate');
+        const modalBody = document.getElementById('modalBody');
+        const closeModalBtn = document.getElementById('closeArticleModal');
+
+        window.openModal = function(id) {
+            const art = articles.find(a => a.id === id);
+            if (!art) return;
+            modalCat.innerText = art.categoryLabel;
+            modalTitle.innerText = art.title;
+            modalDate.innerText = art.date;
+            modalBody.innerHTML = art.content;
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+            lucide.createIcons();
+        };
+
+        function closeModal() {
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = 'auto';
+        }
+
+        closeModalBtn.addEventListener('click', closeModal);
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) closeModal();
+        });
+
+        renderArticles();
+    </script>
+</body>
+</html>
