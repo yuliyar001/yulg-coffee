@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MENU DROPS - YULG COFFEE</title>
+    <meta name="description" content="Katalog menu kopi specialty, non-coffee, pastry, dan dessert pilihan YULG Coffee Shop. Order langsung via WhatsApp.">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23CCFF00'><path d='M2 21h18v-2H2v2zm3-4h10c2.76 0 5-2.24 5-5V7c0-.55-.45-1-1-1h-1V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v10c0 2.21 1.79 4 4 4zm14-8h-1V8h1v3zM5 5h9v10H5V5z'/></svg>">
+
+    <!-- Google Fonts: Permanent Marker, Space Grotesk, Bebas Neue -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Permanent+Marker&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        street: {
+                            950: '#0A0A0C',
+                            900: '#111114',
+                            850: '#17171C',
+                            800: '#202026',
+                            700: '#2D2D36',
+                            600: '#42424E',
+                            400: '#7B7B8D',
+                            200: '#C2C2CE',
+                        },
+                        volt: '#D4FF00',
+                        chalk: '#F4F4F6',
+                    },
+                    fontFamily: {
+                        sans: ['"Space Grotesk"', '"Plus Jakarta Sans"', 'sans-serif'],
+                        graffiti: ['"Permanent Marker"', 'cursive'],
+                        impact: ['"Bebas Neue"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-street-950 text-chalk font-sans antialiased selection:bg-volt selection:text-street-950 pb-24">
+
+    <!-- HEADER & NAVIGATION -->
+    <header class="sticky top-0 z-40 bg-street-950/90 backdrop-blur-md border-b border-street-800">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Brand -->
+                <a href="index.html" class="flex items-center gap-3 group">
+                    <span class="w-10 h-10 rounded-lg bg-volt text-street-950 font-impact text-2xl flex items-center justify-center transform -rotate-3 group-hover:rotate-0 transition duration-300">
+                        Y
+                    </span>
+                    <div class="flex flex-col">
+                        <div class="flex items-center gap-1.5">
+                            <span class="font-impact text-2xl tracking-wider text-white">YULG</span>
+                            <span class="font-graffiti text-volt text-sm -rotate-3 inline-block">COFFEE</span>
+                        </div>
+                        <span class="text-[9px] uppercase tracking-[0.25em] text-street-400 font-mono -mt-1">
+                            STREET CULTURE • 2026
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Nav Links -->
+                <nav class="hidden md:flex items-center gap-7 text-xs font-mono tracking-wider uppercase">
+                    <a href="index.html" class="text-street-400 hover:text-white transition">HOME</a>
+                    <a href="about.html" class="text-street-400 hover:text-white transition">ABOUT</a>
+                    <a href="menu.html" class="text-volt font-bold">MENU</a>
+                    <a href="blog.html" class="text-street-400 hover:text-white transition">ZINE</a>
+                    <a href="kemitraan.html" class="text-street-400 hover:text-white transition">FRANCHISE</a>
+                    <a href="kontak.html" class="text-street-400 hover:text-white transition">SPOT</a>
+                </nav>
+
+                <!-- Actions: Cart Trigger Button -->
+                <div class="flex items-center gap-3">
+                    <button id="cartBtn" class="bg-volt hover:bg-white text-street-950 font-mono font-bold px-4 py-2 rounded text-xs uppercase flex items-center gap-2 transition shadow-[0_0_15px_rgba(212,255,0,0.3)]">
+                        <i data-lucide="shopping-bag" class="w-4 h-4 fill-current"></i>
+                        <span>CART</span>
+                        <span id="cartCountBadge" class="bg-street-950 text-volt text-[10px] px-1.5 py-0.2 rounded font-mono">0</span>
+                    </button>
+                    <a href="index.html" class="text-xs font-mono text-street-400 hover:text-white transition hidden sm:inline-block">
+                        ← BACK
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO HEADER: Urban Street Drops -->
+    <section class="py-14 sm:py-16 border-b border-street-800 bg-street-900/50 relative overflow-hidden">
+        <div class="max-w-4xl mx-auto px-5 text-center relative z-10">
+            <div class="inline-flex items-center gap-2 border border-street-700 bg-street-950 px-3 py-1 rounded-full text-xs font-mono text-volt mb-3">
+                <span>CURRENT DROPS</span>
+                <span>•</span>
+                <span class="font-graffiti text-sm text-white">#StreetBarista</span>
+            </div>
+            <h1 class="font-impact text-4xl sm:text-6xl text-white uppercase tracking-wider">
+                CATALOGUE - MENU DROPS
+            </h1>
+            <p class="text-street-400 text-sm sm:text-base font-sans max-w-lg mx-auto mt-2 leading-relaxed">
+                Pilih menu kopi racikan barista, pastry hangat, atau minuman non-coffee. Tambahkan ke keranjang dan checkout instan ke WhatsApp.
+            </p>
+
+            <!-- Search Filter Bar -->
+            <div class="mt-6 max-w-sm mx-auto relative">
+                <i data-lucide="search" class="w-4 h-4 text-street-400 absolute left-3.5 top-3"></i>
+                <input type="text" id="menuSearchInput" placeholder="Cari nama kopi, pastry, waffle..." class="w-full pl-10 pr-4 py-2.5 rounded-lg border border-street-700 bg-street-950 text-white placeholder-street-500 focus:outline-none focus:border-volt text-xs font-mono">
+            </div>
+        </div>
+    </section>
+
+    <!-- CATEGORY FILTER TABS: Urban Street Tags -->
+    <div class="sticky top-20 z-30 bg-street-950/95 backdrop-blur-md border-b border-street-800 py-3 font-mono text-xs">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+            <div class="flex items-center gap-2 overflow-x-auto pb-1 scrollbar-none" id="categoryFilterContainer">
+                <button class="category-btn active px-4 py-2 rounded font-bold uppercase bg-volt text-street-950 transition" data-category="all">
+                    ALL ITEMS
+                </button>
+                <button class="category-btn px-4 py-2 rounded font-bold uppercase bg-street-900 text-street-300 border border-street-700 hover:border-volt hover:text-white transition" data-category="coffee">
+                    ☕ SPECIALTY COFFEE
+                </button>
+                <button class="category-btn px-4 py-2 rounded font-bold uppercase bg-street-900 text-street-300 border border-street-700 hover:border-volt hover:text-white transition" data-category="non-coffee">
+                    🍵 NON-COFFEE
+                </button>
+                <button class="category-btn px-4 py-2 rounded font-bold uppercase bg-street-900 text-street-300 border border-street-700 hover:border-volt hover:text-white transition" data-category="pastry">
+                    🥐 PASTRY & BAKES
+                </button>
+                <button class="category-btn px-4 py-2 rounded font-bold uppercase bg-street-900 text-street-300 border border-street-700 hover:border-volt hover:text-white transition" data-category="dessert">
+                    🍰 CAKES & DESSERT
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MENU LIST SECTION -->
+    <main class="max-w-7xl mx-auto px-5 sm:px-8 py-12">
+        <div id="menuGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+            <!-- Populated by JS -->
+        </div>
+        <div id="emptyMenuMessage" class="hidden text-center py-16 font-mono text-street-500">
+            ITEM TIDAK DITEMUKAN. COBA KATA KUNCI LAIN.
+        </div>
+    </main>
+
+    <!-- SLIDE-OVER WHATSAPP CART DRAWER (Urban Dark Brutalist) -->
+    <div id="cartModalOverlay" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm hidden transition-opacity">
+        <div class="fixed inset-y-0 right-0 max-w-full flex pl-10">
+            <div class="w-screen max-w-md bg-street-900 border-l border-street-700 shadow-2xl flex flex-col justify-between font-mono">
+                
+                <!-- Cart Header -->
+                <div class="px-6 py-5 bg-street-950 border-b border-street-800 text-white flex items-center justify-between">
+                    <div class="flex items-center gap-2">
+                        <i data-lucide="shopping-bag" class="w-4 h-4 text-volt"></i>
+                        <h2 class="text-sm font-bold tracking-wider">YOUR ORDER BAG</h2>
+                    </div>
+                    <button id="closeCartBtn" class="text-street-400 hover:text-white p-1">
+                        <i data-lucide="x" class="w-5 h-5"></i>
+                    </button>
+                </div>
+
+                <!-- Cart Items List -->
+                <div id="cartItemsContainer" class="flex-1 overflow-y-auto p-6 divide-y divide-street-800 text-xs"></div>
+
+                <!-- Cart Footer / Checkout Form -->
+                <div class="p-6 bg-street-950 border-t border-street-800 space-y-4">
+                    <div class="flex items-center justify-between border-b border-street-800 pb-3">
+                        <span class="text-xs text-street-400 uppercase">SUBTOTAL:</span>
+                        <span id="cartTotalPrice" class="text-xl font-impact tracking-wider text-volt">Rp 0</span>
+                    </div>
+
+                    <div class="space-y-3 pt-1">
+                        <div>
+                            <label class="block text-[10px] font-bold text-street-300 uppercase mb-1">NAMA PEMESAN</label>
+                            <input type="text" id="custName" placeholder="Contoh: Rian Anggara" class="w-full px-3 py-2 rounded border border-street-700 bg-street-900 text-white text-xs focus:outline-none focus:border-volt">
+                        </div>
+
+                        <div class="grid grid-cols-2 gap-2">
+                            <div>
+                                <label class="block text-[10px] font-bold text-street-300 uppercase mb-1">TIPE PESANAN</label>
+                                <select id="orderType" class="w-full px-2.5 py-2 rounded border border-street-700 bg-street-900 text-white text-xs focus:outline-none focus:border-volt">
+                                    <option value="Dine-in (Makan di Tempat)">Dine-in</option>
+                                    <option value="Take Away (Bungkus)">Take Away</option>
+                                    <option value="Delivery (Kirim)">Delivery</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-[10px] font-bold text-street-300 uppercase mb-1">NO. MEJA / ALAMAT</label>
+                                <input type="text" id="tableOrAddress" placeholder="Meja 04 / Alamat" class="w-full px-3 py-2 rounded border border-street-700 bg-street-900 text-white text-xs focus:outline-none focus:border-volt">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-[10px] font-bold text-street-300 uppercase mb-1">CATATAN KHUSUS</label>
+                            <input type="text" id="orderNotes" placeholder="Misal: Less sweet, ice separate" class="w-full px-3 py-2 rounded border border-street-700 bg-street-900 text-white text-xs focus:outline-none focus:border-volt">
+                        </div>
+                    </div>
+
+                    <button id="sendToWhatsAppBtn" class="w-full py-3.5 bg-volt hover:bg-white text-street-950 font-bold rounded text-xs uppercase flex items-center justify-center gap-2 transition shadow-[0_0_15px_rgba(212,255,0,0.3)]">
+                        <i data-lucide="message-circle" class="w-4 h-4 fill-current"></i>
+                        <span>CHECKOUT TO WHATSAPP</span>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="bg-street-950 text-street-400 pt-16 pb-12 border-t border-street-800 mt-20 font-mono text-xs">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 text-center sm:text-left sm:flex sm:justify-between items-center text-street-500">
+            <p>&copy; 2026 YULG COFFEE • ALL RIGHTS RESERVED.</p>
+            <div class="mt-3 sm:mt-0 flex justify-center sm:justify-start gap-4 text-street-400">
+                <a href="index.html" class="hover:text-white">Home</a>
+                <a href="about.html" class="hover:text-white">About</a>
+                <a href="menu.html" class="hover:text-white">Menu</a>
+                <a href="blog.html" class="hover:text-white">Zine</a>
+                <a href="kontak.html" class="hover:text-white">Spot</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        const menuDatabase = [
+            {
+                id: 1,
+                name: "Caffè Americano",
+                category: "coffee",
+                price: 22000,
+                tag: "CLASSIC",
+                desc: "Double shot espresso murni berpadu air jernih dengan karakter tebal.",
+                image: "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                id: 2,
+                name: "YULG Signature Latte",
+                category: "coffee",
+                price: 26000,
+                tag: "BESTSELLER",
+                desc: "Espresso berpadu dengan susu segar gurih dan sentuhan karamel aren khas.",
+                image: "https://images.unsplash.com/photo-1534778101976-62847782c213?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                id: 3,
+                name: "Cappuccino Italiano",
+                category: "coffee",
+                price: 25000,
+                tag: "FAVOURITE",
+                desc: "Perbandingan seimbang espresso, steamed milk, dan busa susu halus bertabur kakao.",
+                image: "https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                id: 4,
+                name: "Manual Brew V60",
+                category: "coffee",
+                price: 28000,
+                tag: "SPECIALTY",
+                desc: "Seduhan tangan filter kertas V60 dengan biji kopi single origin beraroma buah.",
+                image: "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                id: 5,
+                name: "Kyoto Matcha Latte",
+                category: "non-coffee",
+                price: 27000,
+                tag: "NON-COFFEE",
+                desc: "Bubuk matcha murni asal Jepang dipadukan dengan susu segar kental manis.",
+                image: "https://images.unsplash.com/photo-1536256263959-770b48d82b0a?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                id: 6,
+                name: "Signature Dark Chocolate",
+                category: "non-coffee",
+                price: 26000,
+                tag: "CHOCO",
+                desc: "Cokelat pekat berkualitas tinggi disajikan hangat atau dingin dengan manis seimbang.",
+                image: "https://images.unsplash.com/photo-1542990253-0d0f5be5f0ed?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                id: 7,
+                name: "Belgian Chocolate Waffle",
+                category: "pastry",
+                price: 25000,
+                tag: "CRISPY",
+                desc: "Waffle renyah bertabur sirup maple alami atau lelehan cokelat murni.",
+                image: "https://images.unsplash.com/photo-1562376552-0d160a2f238d?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                id: 8,
+                name: "Choco Croissant",
+                category: "pastry",
+                price: 24000,
+                tag: "BAKED",
+                desc: "Pastry mentega Prancis dengan isian cokelat batangan lumer.",
+                image: "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                id: 9,
+                name: "Classic New York Cheesecake",
+                category: "dessert",
+                price: 28000,
+                tag: "DESSERT",
+                desc: "Krim keju panggang lembut dengan dasar remah biskuit graham renyah.",
+                image: "images/classic-cheesecake.jpg"
+            },
+            {
+                id: 10,
+                name: "Tiramisu Melty Cup",
+                category: "dessert",
+                price: 30000,
+                tag: "SWEET",
+                desc: "Biskuit ladyfinger terendam espresso dengan keju mascarpone lembut.",
+                image: "https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=600&q=80"
+            }
+        ];
+
+        let cart = [];
+        const menuGrid = document.getElementById('menuGrid');
+        const emptyMessage = document.getElementById('emptyMenuMessage');
+        const searchInput = document.getElementById('menuSearchInput');
+        const categoryButtons = document.querySelectorAll('.category-btn');
+
+        let currentCategory = 'all';
+        let currentSearchQuery = '';
+
+        function formatIDR(num) {
+            return new Intl.NumberFormat('id-ID', { style: 'currency', currency: 'IDR', maximumFractionDigits: 0 }).format(num);
+        }
+
+        function renderMenu() {
+            menuGrid.innerHTML = '';
+            const filtered = menuDatabase.filter(item => {
+                const matchCat = currentCategory === 'all' || item.category === currentCategory;
+                const matchSearch = item.name.toLowerCase().includes(currentSearchQuery.toLowerCase()) || 
+                                    item.desc.toLowerCase().includes(currentSearchQuery.toLowerCase());
+                return matchCat && matchSearch;
+            });
+
+            if (filtered.length === 0) {
+                emptyMessage.classList.remove('hidden');
+            } else {
+                emptyMessage.classList.add('hidden');
+                filtered.forEach(item => {
+                    const card = document.createElement('div');
+                    card.className = "bg-street-900 border border-street-800 rounded-xl overflow-hidden p-4 flex flex-col justify-between group hover:border-volt transition";
+                    card.innerHTML = `
+                        <div>
+                            <div class="relative rounded-lg overflow-hidden h-48 bg-street-950 mb-3">
+                                <img src="${item.image}" alt="${item.name}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                                <span class="absolute top-2.5 left-2.5 bg-volt text-street-950 font-mono font-bold text-[10px] px-2 py-0.5 rounded">
+                                    ${item.tag}
+                                </span>
+                            </div>
+                            <h3 class="font-impact text-2xl text-white tracking-wide">${item.name}</h3>
+                            <p class="text-xs text-street-400 mt-1 leading-relaxed font-sans line-clamp-2">${item.desc}</p>
+                        </div>
+                        <div class="mt-4 pt-3 border-t border-street-800 flex items-center justify-between font-mono">
+                            <span class="font-bold text-base text-volt">${formatIDR(item.price)}</span>
+                            <button onclick="addToCart(${item.id})" class="text-xs bg-street-800 hover:bg-volt hover:text-street-950 text-white font-bold px-3 py-1.5 rounded transition">
+                                + ADD
+                            </button>
+                        </div>
+                    `;
+                    menuGrid.appendChild(card);
+                });
+            }
+            lucide.createIcons();
+        }
+
+        categoryButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                categoryButtons.forEach(b => {
+                    b.classList.remove('bg-volt', 'text-street-950');
+                    b.classList.add('bg-street-900', 'text-street-300');
+                });
+                btn.classList.add('bg-volt', 'text-street-950');
+                btn.classList.remove('bg-street-900', 'text-street-300');
+                currentCategory = btn.getAttribute('data-category');
+                renderMenu();
+            });
+        });
+
+        searchInput.addEventListener('input', (e) => {
+            currentSearchQuery = e.target.value;
+            renderMenu();
+        });
+
+        window.addToCart = function(productId) {
+            const product = menuDatabase.find(p => p.id === productId);
+            const existing = cart.find(c => c.id === productId);
+            if (existing) {
+                existing.qty += 1;
+            } else {
+                cart.push({ ...product, qty: 1 });
+            }
+            updateCartUI();
+            openCart();
+        };
+
+        window.updateQty = function(productId, delta) {
+            const item = cart.find(c => c.id === productId);
+            if (item) {
+                item.qty += delta;
+                if (item.qty <= 0) {
+                    cart = cart.filter(c => c.id !== productId);
+                }
+            }
+            updateCartUI();
+        };
+
+        function updateCartUI() {
+            const countBadge = document.getElementById('cartCountBadge');
+            const totalCount = cart.reduce((sum, item) => sum + item.qty, 0);
+            countBadge.innerText = totalCount;
+
+            const itemsContainer = document.getElementById('cartItemsContainer');
+            const totalPriceEl = document.getElementById('cartTotalPrice');
+
+            if (cart.length === 0) {
+                itemsContainer.innerHTML = `
+                    <div class="text-center py-16 text-street-500 font-mono text-xs">
+                        YOUR BAG IS EMPTY.
+                    </div>
+                `;
+                totalPriceEl.innerText = formatIDR(0);
+            } else {
+                itemsContainer.innerHTML = '';
+                let total = 0;
+                cart.forEach(item => {
+                    const itemTotal = item.price * item.qty;
+                    total += itemTotal;
+
+                    const row = document.createElement('div');
+                    row.className = "py-3 flex items-center justify-between gap-3";
+                    row.innerHTML = `
+                        <div class="flex-1">
+                            <h4 class="font-bold text-xs text-white uppercase">${item.name}</h4>
+                            <span class="text-[11px] text-street-400">${formatIDR(item.price)} x ${item.qty} = <b class="text-volt">${formatIDR(itemTotal)}</b></span>
+                        </div>
+                        <div class="flex items-center gap-2 border border-street-700 rounded p-1 bg-street-950">
+                            <button onclick="updateQty(${item.id}, -1)" class="w-5 h-5 rounded flex items-center justify-center text-street-400 hover:text-white font-bold">-</button>
+                            <span class="text-xs font-bold px-1 text-white">${item.qty}</span>
+                            <button onclick="updateQty(${item.id}, 1)" class="w-5 h-5 rounded flex items-center justify-center text-street-400 hover:text-white font-bold">+</button>
+                        </div>
+                    `;
+                    itemsContainer.appendChild(row);
+                });
+                totalPriceEl.innerText = formatIDR(total);
+            }
+            lucide.createIcons();
+        }
+
+        const cartOverlay = document.getElementById('cartModalOverlay');
+        const cartBtn = document.getElementById('cartBtn');
+        const closeCartBtn = document.getElementById('closeCartBtn');
+
+        function openCart() { cartOverlay.classList.remove('hidden'); }
+        function closeCart() { cartOverlay.classList.add('hidden'); }
+
+        cartBtn.addEventListener('click', openCart);
+        closeCartBtn.addEventListener('click', closeCart);
+        cartOverlay.addEventListener('click', (e) => {
+            if (e.target === cartOverlay) closeCart();
+        });
+
+        document.getElementById('sendToWhatsAppBtn').addEventListener('click', () => {
+            if (cart.length === 0) {
+                alert("Keranjang pesanan masih kosong.");
+                return;
+            }
+
+            const name = document.getElementById('custName').value.trim() || "Crew YULG";
+            const orderType = document.getElementById('orderType').value;
+            const tableOrAddress = document.getElementById('tableOrAddress').value.trim() || "-";
+            const notes = document.getElementById('orderNotes').value.trim() || "-";
+
+            let total = 0;
+            let itemsText = "";
+            cart.forEach((item, index) => {
+                const subtotal = item.price * item.qty;
+                total += subtotal;
+                itemsText += `${index + 1}. ${item.name} (x${item.qty}) = ${formatIDR(subtotal)}\n`;
+            });
+
+            const waMessage = 
+`⚡ *ORDER DROPS - YULG COFFEE* ⚡
+Name: ${name}
+Type: ${orderType}
+Spot/Address: ${tableOrAddress}
+Notes: ${notes}
+
+Items:
+${itemsText}
+Total: ${formatIDR(total)}
+Ready to brew! ☕`;
+
+            const encodedMessage = encodeURIComponent(waMessage);
+            window.open(`https://wa.me/6289528935587?text=${encodedMessage}`, '_blank');
+        });
+
+        renderMenu();
+        updateCartUI();
+    </script>
+</body>
+</html>
