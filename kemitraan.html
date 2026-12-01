@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FRANCHISE OPPORTUNITY - YULG COFFEE</title>
+    <meta name="description" content="Peluang kemitraan bisnis kedai kopi urban streetwear YULG Coffee. 0% royalty, mesin espresso komersial, dan pelatihan barista.">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23CCFF00'><path d='M2 21h18v-2H2v2zm3-4h10c2.76 0 5-2.24 5-5V7c0-.55-.45-1-1-1h-1V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v10c0 2.21 1.79 4 4 4zm14-8h-1V8h1v3zM5 5h9v10H5V5z'/></svg>">
+
+    <!-- Google Fonts: Permanent Marker, Space Grotesk, Bebas Neue -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Permanent+Marker&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        street: {
+                            950: '#0A0A0C',
+                            900: '#111114',
+                            850: '#17171C',
+                            800: '#202026',
+                            700: '#2D2D36',
+                            600: '#42424E',
+                            400: '#7B7B8D',
+                            200: '#C2C2CE',
+                        },
+                        volt: '#D4FF00',
+                        chalk: '#F4F4F6',
+                    },
+                    fontFamily: {
+                        sans: ['"Space Grotesk"', '"Plus Jakarta Sans"', 'sans-serif'],
+                        graffiti: ['"Permanent Marker"', 'cursive'],
+                        impact: ['"Bebas Neue"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-street-950 text-chalk font-sans antialiased selection:bg-volt selection:text-street-950">
+
+    <!-- HEADER -->
+    <header class="sticky top-0 z-40 bg-street-950/90 backdrop-blur-md border-b border-street-800">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+            <div class="flex items-center justify-between h-20">
+                <a href="index.html" class="flex items-center gap-3 group">
+                    <span class="w-10 h-10 rounded-lg bg-volt text-street-950 font-impact text-2xl flex items-center justify-center transform -rotate-3 group-hover:rotate-0 transition duration-300">
+                        Y
+                    </span>
+                    <div class="flex flex-col">
+                        <div class="flex items-center gap-1.5">
+                            <span class="font-impact text-2xl tracking-wider text-white">YULG</span>
+                            <span class="font-graffiti text-volt text-sm -rotate-3 inline-block">COFFEE</span>
+                        </div>
+                        <span class="text-[9px] uppercase tracking-[0.25em] text-street-400 font-mono -mt-1">
+                            STREET CULTURE • 2026
+                        </span>
+                    </div>
+                </a>
+
+                <nav class="hidden md:flex items-center gap-7 text-xs font-mono tracking-wider uppercase">
+                    <a href="index.html" class="text-street-400 hover:text-white transition">HOME</a>
+                    <a href="about.html" class="text-street-400 hover:text-white transition">ABOUT</a>
+                    <a href="menu.html" class="text-street-400 hover:text-white transition">MENU</a>
+                    <a href="blog.html" class="text-street-400 hover:text-white transition">ZINE</a>
+                    <a href="kemitraan.html" class="text-volt font-bold">FRANCHISE</a>
+                    <a href="kontak.html" class="text-street-400 hover:text-white transition">SPOT</a>
+                </nav>
+
+                <div class="flex items-center gap-3">
+                    <a href="#daftarMitra" class="bg-volt hover:bg-white text-street-950 font-mono font-bold px-4 py-2 rounded text-xs uppercase transition">
+                        JOIN THE GANG
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO HEADER -->
+    <section class="py-16 sm:py-24 border-b border-street-800 bg-street-900/40 relative">
+        <div class="max-w-3xl mx-auto px-5 text-center">
+            <span class="text-xs font-mono text-volt uppercase tracking-widest">EXPAND THE SCENE</span>
+            <h1 class="font-impact text-5xl sm:text-7xl text-white uppercase mt-2 mb-4 leading-[0.95]">
+                BUKA KEDAI KOPI SENDIRI <br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-volt via-white to-street-400">BERSAMA YULG COFFEE</span>
+            </h1>
+            <p class="text-street-400 text-sm sm:text-base font-sans max-w-lg mx-auto leading-relaxed">
+                Konsep bisnis kedai kopi urban streetwear yang siap jalan (*turnkey system*), peralatan komersial standar barista, dan tanpa royalti bulanan.
+            </p>
+            <div class="mt-8 flex justify-center gap-4 font-mono text-xs uppercase">
+                <a href="#paket" class="bg-volt hover:bg-white text-street-950 font-bold px-6 py-3 rounded transition shadow-[0_0_15px_rgba(212,255,0,0.3)]">
+                    LIHAT PAKET KEMITRAAN
+                </a>
+                <a href="https://wa.me/6289528935587?text=Halo%20kak%2C%20saya%20tertarik%20konsultasi%20franchise%20YULG" target="_blank" class="border border-street-700 hover:border-volt text-white px-6 py-3 rounded transition bg-street-900">
+                    KONSULTASI VIA WA
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4 PERKS: Industrial Street Style -->
+    <section class="py-20 sm:py-24 border-b border-street-800">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6 font-mono">
+                <div class="p-6 rounded-xl border border-street-800 bg-street-900">
+                    <span class="font-impact text-4xl text-volt block mb-2">0%</span>
+                    <h3 class="font-bold text-white text-sm mb-1 uppercase">NO ROYALTY FEE</h3>
+                    <p class="text-xs text-street-400 font-sans leading-relaxed">100% keuntungan operasional bersih harian adalah milik mitra sepenuhnya.</p>
+                </div>
+                <div class="p-6 rounded-xl border border-street-800 bg-street-900">
+                    <span class="font-impact text-4xl text-volt block mb-2">100%</span>
+                    <h3 class="font-bold text-white text-sm mb-1 uppercase">COMMERCIAL GEAR</h3>
+                    <p class="text-xs text-street-400 font-sans leading-relaxed">Mesin espresso dual group, grinder presisi, dan set peralatan lengkap.</p>
+                </div>
+                <div class="p-6 rounded-xl border border-street-800 bg-street-900">
+                    <span class="font-impact text-4xl text-volt block mb-2">SOP</span>
+                    <h3 class="font-bold text-white text-sm mb-1 uppercase">CREW TRAINING</h3>
+                    <p class="text-xs text-street-400 font-sans leading-relaxed">Pelatihan intensif barista hingga mahir meracik seluruh menu signature.</p>
+                </div>
+                <div class="p-6 rounded-xl border border-street-800 bg-street-900">
+                    <span class="font-impact text-4xl text-volt block mb-2">ROI</span>
+                    <h3 class="font-bold text-white text-sm mb-1 uppercase">EST. 8-12 MONTHS</h3>
+                    <p class="text-xs text-street-400 font-sans leading-relaxed">Model bisnis teruji di pasar anak muda, pekerja kreatif, dan mahasiswa.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3 PAKET: Brutalist Street Style -->
+    <section id="paket" class="py-20 bg-street-900/40 border-b border-street-800">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+            <div class="max-w-md mb-12">
+                <span class="text-xs font-mono text-volt uppercase tracking-widest">INVESTMENT TIERS</span>
+                <h2 class="font-impact text-4xl sm:text-5xl text-white tracking-wide uppercase mt-1">
+                    PILIHAN PAKET KEMITRAAN
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 font-mono">
+                <!-- Paket 1 -->
+                <div class="bg-street-900 rounded-xl p-6 border border-street-800 flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs text-street-400 uppercase">BOOTH / CONTAINER</span>
+                        <h3 class="font-impact text-3xl text-white mt-1">PAKET EXPRESS</h3>
+                        <p class="text-xs text-street-400 font-sans mt-1">Ideal untuk lobby kantor, food court, atau depan minimarket.</p>
+                        <div class="my-6 pb-4 border-b border-street-800">
+                            <span class="font-impact text-3xl text-volt">Rp 35.000.000</span>
+                        </div>
+                        <ul class="space-y-2.5 text-xs text-street-300 mb-6">
+                            <li>• Booth portable desain graffiti YULG</li>
+                            <li>• Mesin espresso & grinder komersial</li>
+                            <li>• Bahan baku awal 200 cup</li>
+                            <li>• Pelatihan barista & POS kasir</li>
+                        </ul>
+                    </div>
+                    <a href="#daftarMitra" class="w-full text-center py-3 rounded border border-street-700 text-xs font-bold text-white hover:border-volt hover:text-volt transition">PILIH EXPRESS</a>
+                </div>
+
+                <!-- Paket 2 -->
+                <div class="bg-street-900 rounded-xl p-6 border-2 border-volt flex flex-col justify-between shadow-[0_0_20px_rgba(212,255,0,0.15)] relative">
+                    <span class="absolute -top-3 right-4 bg-volt text-street-950 text-[10px] font-black uppercase px-2 py-0.5 rounded font-mono">
+                        MOST POPULAR
+                    </span>
+                    <div>
+                        <span class="text-xs text-volt uppercase">RUKO / MINI CAFE</span>
+                        <h3 class="font-impact text-3xl text-white mt-1">COMPACT CAFE</h3>
+                        <p class="text-xs text-street-400 font-sans mt-1">Konsep kedai santai & WFC kapasitas 20-30 kursi.</p>
+                        <div class="my-6 pb-4 border-b border-street-800">
+                            <span class="font-impact text-3xl text-volt">Rp 75.000.000</span>
+                        </div>
+                        <ul class="space-y-2.5 text-xs text-street-300 mb-6">
+                            <li>• Desain interior bar graffiti standar YULG</li>
+                            <li>• Mesin espresso dual group komersial</li>
+                            <li>• Bahan baku awal 500 porsi</li>
+                            <li>• Pelatihan 2 barista & sertifikasi</li>
+                            <li>• Materi promosi grand opening</li>
+                        </ul>
+                    </div>
+                    <a href="#daftarMitra" class="w-full text-center py-3 rounded bg-volt text-street-950 font-bold text-xs uppercase hover:bg-white transition">PILIH COMPACT</a>
+                </div>
+
+                <!-- Paket 3 -->
+                <div class="bg-street-900 rounded-xl p-6 border border-street-800 flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs text-street-400 uppercase">FULL CONCEPT SPOT</span>
+                        <h3 class="font-impact text-3xl text-white mt-1">FULL CONCEPT CAFE</h3>
+                        <p class="text-xs text-street-400 font-sans mt-1">Kedai skala penuh dengan area indoor AC, outdoor, & pastry.</p>
+                        <div class="my-6 pb-4 border-b border-street-800">
+                            <span class="font-impact text-3xl text-volt">Rp 150.000.000</span>
+                        </div>
+                        <ul class="space-y-2.5 text-xs text-street-300 mb-6">
+                            <li>• Full set meja kursi ergonomis</li>
+                            <li>• Mesin espresso premium Italia & manual brew</li>
+                            <li>• Oven pastry & perlengkapan dapur</li>
+                            <li>• Pendampingan operasional selama 1 bulan</li>
+                        </ul>
+                    </div>
+                    <a href="#daftarMitra" class="w-full text-center py-3 rounded border border-street-700 text-xs font-bold text-white hover:border-volt hover:text-volt transition">PILIH FULL SPOT</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FORM PENDAFTARAN -->
+    <section id="daftarMitra" class="py-20 sm:py-24 font-mono">
+        <div class="max-w-xl mx-auto px-5">
+            <div class="bg-street-900 rounded-2xl p-8 border border-street-800 shadow-2xl">
+                <div class="mb-6">
+                    <span class="text-xs text-volt uppercase tracking-widest">APPLICATION FORM</span>
+                    <h2 class="font-impact text-3xl sm:text-4xl text-white uppercase mt-1">
+                        PENGAJUAN CALON MITRA
+                    </h2>
+                </div>
+
+                <form id="partnerForm" class="space-y-4 text-xs">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-street-300 uppercase mb-1">NAMA LENGKAP</label>
+                            <input type="text" id="partnerName" required placeholder="Nama Anda" class="w-full px-3 py-2.5 rounded border border-street-700 bg-street-950 text-white focus:outline-none focus:border-volt">
+                        </div>
+                        <div>
+                            <label class="block text-street-300 uppercase mb-1">NO. WHATSAPP</label>
+                            <input type="tel" id="partnerPhone" required placeholder="08xxxxxxxxxx" class="w-full px-3 py-2.5 rounded border border-street-700 bg-street-950 text-white focus:outline-none focus:border-volt">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-street-300 uppercase mb-1">KOTA / RENCANA LOKASI</label>
+                            <input type="text" id="partnerCity" required placeholder="Jakarta / Bandung" class="w-full px-3 py-2.5 rounded border border-street-700 bg-street-950 text-white focus:outline-none focus:border-volt">
+                        </div>
+                        <div>
+                            <label class="block text-street-300 uppercase mb-1">PILIHAN PAKET</label>
+                            <select id="partnerPackage" class="w-full px-3 py-2.5 rounded border border-street-700 bg-street-950 text-white focus:outline-none focus:border-volt">
+                                <option value="Paket Express (Rp 35 Juta)">Paket Express (Rp 35 Juta)</option>
+                                <option value="Paket Compact Cafe (Rp 75 Juta)">Paket Compact Cafe (Rp 75 Juta)</option>
+                                <option value="Full Concept Cafe (Rp 150 Juta)">Full Concept Cafe (Rp 150 Juta)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-street-300 uppercase mb-1">PESAN / CATATAN SPESIFIK</label>
+                        <textarea id="partnerMessage" rows="3" placeholder="Informasi lokasi atau pertanyaan..." class="w-full px-3 py-2.5 rounded border border-street-700 bg-street-950 text-white focus:outline-none focus:border-volt font-sans"></textarea>
+                    </div>
+
+                    <button type="submit" class="w-full py-3.5 bg-volt hover:bg-white text-street-950 font-bold rounded uppercase transition shadow-[0_0_15px_rgba(212,255,0,0.3)]">
+                        KIRIM PENGAJUAN KE WHATSAPP
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-street-950 text-street-400 pt-16 pb-12 border-t border-street-800 font-mono text-xs">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 text-center sm:text-left sm:flex sm:justify-between items-center text-street-500">
+            <p>&copy; 2026 YULG COFFEE • ALL RIGHTS RESERVED.</p>
+            <div class="mt-3 sm:mt-0 flex justify-center sm:justify-start gap-4 text-street-400">
+                <a href="index.html" class="hover:text-white">Home</a>
+                <a href="about.html" class="hover:text-white">About</a>
+                <a href="menu.html" class="hover:text-white">Menu</a>
+                <a href="blog.html" class="hover:text-white">Zine</a>
+                <a href="kontak.html" class="hover:text-white">Spot</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+        document.getElementById('partnerForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const name = document.getElementById('partnerName').value.trim();
+            const phone = document.getElementById('partnerPhone').value.trim();
+            const city = document.getElementById('partnerCity').value.trim();
+            const pkg = document.getElementById('partnerPackage').value;
+            const msg = document.getElementById('partnerMessage').value.trim() || "-";
+
+            const waText = 
+`⚡ *PENGAJUAN MITRA FRANCHISE - YULG COFFEE* ⚡
+Name: ${name}
+WhatsApp: ${phone}
+City: ${city}
+Package: ${pkg}
+Notes: ${msg}
+Mohon kirimkan proposal lengkap. Terima kasih!`;
+
+            const encoded = encodeURIComponent(waText);
+            window.open(`https://wa.me/6289528935587?text=${encoded}`, '_blank');
+        });
+    </script>
+</body>
+</html>
