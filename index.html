@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YULG COFFEE - Urban Streetwear & Specialty Coffee</title>
+    <meta name="description" content="Kedai kopi berkonsep urban street culture & graffiti. Specialty arabica beans, artisan bakes, dan ruang nongkrong kekinian.">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23CCFF00'><path d='M2 21h18v-2H2v2zm3-4h10c2.76 0 5-2.24 5-5V7c0-.55-.45-1-1-1h-1V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v10c0 2.21 1.79 4 4 4zm14-8h-1V8h1v3zM5 5h9v10H5V5z'/></svg>">
+
+    <!-- Google Fonts: Permanent Marker (Graffiti Tag), Space Grotesk (Modern Urban), Bebas Neue (Streetwear Bold), Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Permanent+Marker&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        street: {
+                            950: '#0A0A0C', // Ultra Dark Concrete
+                            900: '#111114',
+                            850: '#17171C',
+                            800: '#202026',
+                            700: '#2D2D36',
+                            600: '#42424E',
+                            400: '#7B7B8D',
+                            200: '#C2C2CE',
+                            100: '#EEEEF2',
+                        },
+                        volt: '#D4FF00',      // Neon Spray Lime / Volt
+                        sprayorange: '#FF5500', // Spray Hazard Orange
+                        chalk: '#F4F4F6',
+                    },
+                    fontFamily: {
+                        sans: ['"Space Grotesk"', '"Plus Jakarta Sans"', 'sans-serif'],
+                        graffiti: ['"Permanent Marker"', 'cursive'],
+                        impact: ['"Bebas Neue"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .spray-tag {
+            text-shadow: 2px 2px 0px rgba(0,0,0,0.8), 0 0 15px rgba(212,255,0,0.4);
+        }
+        .urban-grid {
+            background-size: 32px 32px;
+            background-image: 
+                linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+        }
+    </style>
+</head>
+<body class="bg-street-950 text-chalk font-sans antialiased selection:bg-volt selection:text-street-950 urban-grid min-h-screen">
+
+    <!-- TOP STREET NAVIGATION -->
+    <header class="sticky top-0 z-50 bg-street-950/90 backdrop-blur-md border-b border-street-800">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+            <div class="flex items-center justify-between h-20">
+                
+                <!-- Brand: Street Graffiti Tag -->
+                <a href="index.html" class="flex items-center gap-3 group">
+                    <span class="w-10 h-10 rounded-lg bg-volt text-street-950 font-impact text-2xl flex items-center justify-center transform -rotate-3 group-hover:rotate-0 transition duration-300 shadow-[0_0_15px_rgba(212,255,0,0.5)]">
+                        Y
+                    </span>
+                    <div class="flex flex-col">
+                        <div class="flex items-center gap-1.5">
+                            <span class="font-impact text-2xl sm:text-3xl tracking-wider text-white">YULG</span>
+                            <span class="font-graffiti text-volt text-sm sm:text-base -rotate-3 inline-block">COFFEE</span>
+                        </div>
+                        <span class="text-[9px] uppercase tracking-[0.25em] text-street-400 font-mono -mt-1">
+                            STREET CULTURE • 2026
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Nav Links -->
+                <nav class="hidden md:flex items-center gap-7 text-xs font-mono tracking-wider uppercase">
+                    <a href="index.html" class="text-volt font-bold flex items-center gap-1">
+                        HOME
+                    </a>
+                    <a href="about.html" class="text-street-400 hover:text-white transition flex items-center gap-1">
+                        ABOUT
+                    </a>
+                    <a href="menu.html" class="text-street-400 hover:text-white transition flex items-center gap-1">
+                        MENU
+                        <span class="bg-volt text-street-950 text-[9px] font-black px-1.5 py-0.2 rounded font-sans ml-0.5">DROP</span>
+                    </a>
+                    <a href="blog.html" class="text-street-400 hover:text-white transition flex items-center gap-1">
+                        ZINE
+                    </a>
+                    <a href="kemitraan.html" class="text-street-400 hover:text-white transition flex items-center gap-1">
+                        FRANCHISE
+                    </a>
+                    <a href="kontak.html" class="text-street-400 hover:text-white transition flex items-center gap-1">
+                        SPOT
+                    </a>
+                </nav>
+
+                <!-- Actions: Search & Order -->
+                <div class="hidden md:flex items-center gap-4">
+                    <button id="openSearchBtn" class="text-street-400 hover:text-volt transition p-2">
+                        <i data-lucide="search" class="w-4 h-4"></i>
+                    </button>
+                    <a href="https://www.instagram.com/yar.coffee_" target="_blank" class="text-street-400 hover:text-pink-400 transition p-2">
+                        <i data-lucide="instagram" class="w-4 h-4"></i>
+                    </a>
+                    <a href="menu.html" class="bg-volt hover:bg-white text-street-950 font-bold px-5 py-2.5 rounded-md text-xs uppercase tracking-wider font-mono transition transform hover:-translate-y-0.5 shadow-[0_0_15px_rgba(212,255,0,0.3)]">
+                        ORDER NOW
+                    </a>
+                </div>
+
+                <!-- Mobile Hamburger Toggle -->
+                <div class="flex items-center gap-3 md:hidden">
+                    <button id="mobileSearchBtn" class="text-street-400">
+                        <i data-lucide="search" class="w-5 h-5"></i>
+                    </button>
+                    <button id="hamburgerBtn" class="text-white p-1">
+                        <i data-lucide="menu" id="menuIcon" class="w-6 h-6"></i>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Mobile Drawer -->
+        <div id="mobileMenu" class="hidden md:hidden bg-street-900 border-b border-street-800 px-6 py-6 space-y-4 font-mono text-xs uppercase tracking-wider">
+            <a href="index.html" class="block text-volt font-bold">HOME</a>
+            <a href="about.html" class="block text-street-400 hover:text-white">ABOUT</a>
+            <a href="menu.html" class="block text-street-400 hover:text-white">MENU (DROPS)</a>
+            <a href="blog.html" class="block text-street-400 hover:text-white">ZINE & STORIES</a>
+            <a href="kemitraan.html" class="block text-street-400 hover:text-white">FRANCHISE</a>
+            <a href="kontak.html" class="block text-street-400 hover:text-white">SPOT & RESERVATION</a>
+            <div class="pt-4 border-t border-street-800 flex items-center justify-between">
+                <a href="https://www.instagram.com/yar.coffee_" target="_blank" class="text-street-400 text-xs">@yar.coffee_</a>
+                <a href="menu.html" class="bg-volt text-street-950 font-bold px-4 py-2 rounded text-xs uppercase">Order Kopi</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- SEARCH MODAL (Urban Dark Mode) -->
+    <div id="searchModal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-md hidden items-center justify-center p-4">
+        <div class="bg-street-900 border border-street-700 rounded-xl max-w-lg w-full p-6 shadow-2xl">
+            <div class="flex items-center justify-between pb-3 border-b border-street-800">
+                <span class="text-xs font-mono uppercase tracking-widest text-volt">SEARCH CATALOGUE</span>
+                <button id="closeSearchBtn" class="text-street-400 hover:text-white p-1">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+            <div class="mt-4">
+                <input type="text" id="searchInput" placeholder="Cari kopi, americano, cheesecake, waffle..." class="w-full px-4 py-3 rounded-lg border border-street-700 bg-street-950 text-white placeholder-street-500 focus:outline-none focus:border-volt text-sm font-mono">
+            </div>
+            <div id="searchResults" class="mt-4 max-h-60 overflow-y-auto divide-y divide-street-800 text-sm font-mono"></div>
+        </div>
+    </div>
+
+    <!-- 1. HERO SECTION: Urban Street & Graffiti Style -->
+    <section class="relative pt-12 pb-20 sm:py-24 overflow-hidden border-b border-street-800">
+        <!-- Background Neon Glow & Stencil Watermark -->
+        <div class="absolute top-1/4 -left-32 w-96 h-96 bg-volt/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-10 right-0 font-impact text-[140px] sm:text-[200px] text-street-900/40 select-none pointer-events-none leading-none tracking-tighter">
+            STREET
+        </div>
+
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+                
+                <!-- Left: Big Graffiti Typography -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    
+                    <div class="inline-flex items-center gap-2 border border-street-700 bg-street-900/90 px-3.5 py-1.5 rounded-full text-xs font-mono">
+                        <span class="w-2 h-2 rounded-full bg-volt shadow-[0_0_8px_#D4FF00]"></span>
+                        <span class="text-street-200">JAKARTA URBAN COFFEE SPOT</span>
+                        <span class="text-street-600">•</span>
+                        <span class="font-graffiti text-volt text-sm">#DripOnly</span>
+                    </div>
+
+                    <h1 class="font-impact text-5xl sm:text-7xl lg:text-8xl tracking-tight text-white uppercase leading-[0.95]">
+                        BUKAN SEKADAR <br>
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-volt via-white to-street-400">KOPI BIASA.</span>
+                    </h1>
+
+                    <div class="relative py-1">
+                        <span class="font-graffiti text-volt text-2xl sm:text-3xl -rotate-2 inline-block spray-tag">
+                            "We serve the richest coffee in the city!"
+                        </span>
+                    </div>
+
+                    <p class="text-street-400 text-sm sm:text-base max-w-xl mx-auto lg:mx-0 font-sans leading-relaxed">
+                        Perpaduan kultur jalanan, musik lo-fi hip-hop, dan biji kopi 100% specialty Arabica. Tempat terbaik untuk nongkrong, skena kreatif, hingga kerja fokus (WFC).
+                    </p>
+
+                    <!-- CTAs -->
+                    <div class="pt-4 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 font-mono text-xs tracking-wider uppercase">
+                        <a href="menu.html" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-volt text-street-950 font-bold px-8 py-4 rounded-md hover:bg-white transition transform hover:-translate-y-0.5 shadow-[0_0_20px_rgba(212,255,0,0.4)]">
+                            <i data-lucide="zap" class="w-4 h-4 fill-current"></i>
+                            <span>EXPLORE MENU DROPS</span>
+                        </a>
+
+                        <a href="kontak.html" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 border border-street-700 hover:border-volt text-street-300 hover:text-white px-7 py-4 rounded-md transition bg-street-900/50">
+                            <i data-lucide="map-pin" class="w-4 h-4 text-volt"></i>
+                            <span>VISIT SPOT & RESERVASI</span>
+                        </a>
+                    </div>
+
+                    <!-- Stencil Badges -->
+                    <div class="pt-8 grid grid-cols-3 gap-4 border-t border-street-800/80 max-w-md mx-auto lg:mx-0 font-mono text-left">
+                        <div class="border-l-2 border-volt pl-3">
+                            <span class="block text-xl font-impact tracking-wider text-white">100%</span>
+                            <span class="text-[10px] text-street-400 uppercase">Specialty Beans</span>
+                        </div>
+                        <div class="border-l-2 border-volt pl-3">
+                            <span class="block text-xl font-impact tracking-wider text-white">100 MBPS</span>
+                            <span class="text-[10px] text-street-400 uppercase">Fiber WiFi • WFC</span>
+                        </div>
+                        <div class="border-l-2 border-volt pl-3">
+                            <span class="block text-xl font-impact tracking-wider text-white">LATE NIGHT</span>
+                            <span class="text-[10px] text-street-400 uppercase">Open Every Day</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Right: Urban Street Photo with Graffiti Accents -->
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="relative w-full max-w-md">
+                        
+                        <!-- Graffiti Floating Sticker 1 -->
+                        <div class="absolute -top-4 -left-4 z-20 bg-volt text-street-950 font-graffiti text-sm px-3.5 py-1.5 rounded transform -rotate-6 shadow-xl border border-black">
+                            ★ Fresh Brew Only!
+                        </div>
+
+                        <!-- Graffiti Floating Sticker 2 -->
+                        <div class="absolute -bottom-4 -right-3 z-20 bg-street-900 border border-street-700 text-white font-mono text-xs px-3.5 py-2 rounded-lg transform rotate-2 shadow-2xl flex items-center gap-2">
+                            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                            <span>@yar.coffee_</span>
+                        </div>
+
+                        <!-- Main Image Container: Street Aesthetic -->
+                        <div class="relative rounded-2xl overflow-hidden border-2 border-street-700 bg-street-900 shadow-2xl group">
+                            <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=800&q=80" alt="YULG Coffee Hand Crafted Latte Art" class="w-full h-[450px] object-cover filter contrast-115 brightness-105 group-hover:scale-105 transition duration-700">
+                            
+                            <!-- Urban Tape Overlay -->
+                            <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-street-950 via-street-950/70 to-transparent p-5">
+                                <span class="font-mono text-[10px] text-volt tracking-widest uppercase block">SIGNATURE ARTISAN ROAST</span>
+                                <span class="font-impact text-2xl text-white tracking-wide">HAND-CRAFTED LATTE ART</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. STREET CULTURE VALUE STRIP (Urban Brutalist Marquee Banner) -->
+    <div class="bg-volt text-street-950 py-3 font-mono font-black text-xs sm:text-sm uppercase tracking-widest overflow-hidden border-y border-black">
+        <div class="flex items-center gap-6 whitespace-nowrap overflow-x-hidden">
+            <span>⚡ 100% SPECIALTY ARABICA</span>
+            <span>•</span>
+            <span>URBAN STREET ROAST</span>
+            <span>•</span>
+            <span>COFFEE & STREETWEAR CULTURE</span>
+            <span>•</span>
+            <span>NO BAD DAYS ONLY COFFEE</span>
+            <span>•</span>
+            <span>FRESH PASTRIES DAILY</span>
+            <span>•</span>
+            <span>FREE HIGH-SPEED WIFI (100 MBPS)</span>
+            <span>•</span>
+            <span>JAKARTA SCENE</span>
+            <span>•</span>
+            <span>⚡ YULG COFFEE GANG</span>
+        </div>
+    </div>
+
+    <!-- 3. SECTION SPOTS - SUASANA KAFE (Urban Concrete Gallery) -->
+    <section class="py-20 sm:py-24 border-b border-street-800">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+                <div>
+                    <span class="text-xs font-mono text-volt uppercase tracking-widest">THE VIBE</span>
+                    <h2 class="font-impact text-4xl sm:text-5xl text-white tracking-wide uppercase mt-1">
+                        SUASANA KEDAI - GRAFFITI & CONCRETE
+                    </h2>
+                    <p class="text-street-400 text-sm mt-2 max-w-xl">
+                        Kombinasi mural seni jalanan, meja komunal yang luas, colokan di setiap spot, dan aroma biji kopi segar yang dipanggang.
+                    </p>
+                </div>
+                <div class="mt-4 md:mt-0 font-mono text-xs">
+                    <span class="text-street-500">TAGGED BY:</span>
+                    <span class="font-graffiti text-volt text-lg ml-1">@yar.coffee_</span>
+                </div>
+            </div>
+
+            <!-- Street Photo Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <div class="relative group rounded-xl overflow-hidden border border-street-800 bg-street-900">
+                    <img src="images/espresso-lab.jpg" alt="Espresso Machine Station" class="w-full h-72 object-cover group-hover:scale-105 transition duration-500 filter contrast-110 brightness-100">
+                    <div class="absolute inset-0 bg-gradient-to-t from-street-950 via-transparent to-transparent opacity-90"></div>
+                    <div class="absolute bottom-4 left-4 right-4">
+                        <span class="font-mono text-[10px] text-volt block">01. BREW STATION</span>
+                        <h4 class="font-impact text-xl text-white tracking-wide">ESPRESSO LAB</h4>
+                    </div>
+                </div>
+
+                <div class="relative group rounded-xl overflow-hidden border border-street-800 bg-street-900">
+                    <img src="https://images.unsplash.com/photo-1517256064527-09c73fc73e38?auto=format&fit=crop&w=600&q=80" alt="WFC Creative Spot" class="w-full h-72 object-cover group-hover:scale-105 transition duration-500 filter contrast-110 brightness-100">
+                    <div class="absolute inset-0 bg-gradient-to-t from-street-950 via-transparent to-transparent opacity-90"></div>
+                    <div class="absolute bottom-4 left-4 right-4">
+                        <span class="font-mono text-[10px] text-volt block">02. CO-WORKING</span>
+                        <h4 class="font-impact text-xl text-white tracking-wide">CREATIVE WFC SPOT</h4>
+                    </div>
+                </div>
+
+                <div class="relative group rounded-xl overflow-hidden border border-street-800 bg-street-900">
+                    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=600&q=80" alt="Artisan Bakes & Coffee" class="w-full h-72 object-cover group-hover:scale-105 transition duration-500 filter contrast-110 brightness-100">
+                    <div class="absolute inset-0 bg-gradient-to-t from-street-950 via-transparent to-transparent opacity-90"></div>
+                    <div class="absolute bottom-4 left-4 right-4">
+                        <span class="font-mono text-[10px] text-volt block">03. ARTISAN BAKES</span>
+                        <h4 class="font-impact text-xl text-white tracking-wide">WARM BAKES & MORNINGS</h4>
+                    </div>
+                </div>
+
+                <div class="relative group rounded-xl overflow-hidden border border-street-800 bg-street-900">
+                    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=80" alt="Manual Brew Pour Over" class="w-full h-72 object-cover group-hover:scale-105 transition duration-500 filter contrast-110 brightness-100">
+                    <div class="absolute inset-0 bg-gradient-to-t from-street-950 via-transparent to-transparent opacity-90"></div>
+                    <div class="absolute bottom-4 left-4 right-4">
+                        <span class="font-mono text-[10px] text-volt block">04. SINGLE ORIGIN</span>
+                        <h4 class="font-impact text-xl text-white tracking-wide">MANUAL POUR OVER</h4>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. SECTION MENU DROPS - FAVORITE ITEMS -->
+    <section class="py-20 sm:py-24 border-b border-street-800 bg-street-900/40">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-12">
+                <div>
+                    <span class="text-xs font-mono text-volt uppercase tracking-widest">DAILY DROPS</span>
+                    <h2 class="font-impact text-4xl sm:text-5xl text-white tracking-wide uppercase mt-1">
+                        SIGNATURE MENU - PILIHAN UTAMA
+                    </h2>
+                </div>
+                <div class="mt-4 sm:mt-0 font-mono text-xs">
+                    <a href="menu.html" class="inline-flex items-center gap-2 bg-street-800 hover:bg-volt hover:text-street-950 text-white px-5 py-2.5 rounded border border-street-700 transition">
+                        <span>LIHAT SEMUA MENU & PESAN</span>
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Street Menu Cards -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <!-- Item 1 -->
+                <div class="bg-street-900 border border-street-800 rounded-xl overflow-hidden p-4 flex flex-col justify-between group hover:border-volt transition">
+                    <div>
+                        <div class="relative rounded-lg overflow-hidden h-52 bg-street-950 mb-4">
+                            <img src="https://images.unsplash.com/photo-1551030173-122aabc4489c?auto=format&fit=crop&w=600&q=80" alt="Caffè Americano" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <span class="absolute top-2.5 left-2.5 bg-volt text-street-950 font-mono font-bold text-[10px] px-2 py-0.5 rounded">CLASSIC</span>
+                        </div>
+                        <h3 class="font-impact text-2xl text-white tracking-wide">CAFFÈ AMERICANO</h3>
+                        <p class="text-xs text-street-400 mt-1 font-sans leading-relaxed">Double shot espresso murni berpadu air jernih dengan karakter tebal.</p>
+                    </div>
+                    <div class="mt-5 pt-3 border-t border-street-800 flex items-center justify-between font-mono">
+                        <span class="font-bold text-base text-volt">Rp 22.000</span>
+                        <a href="https://wa.me/6289528935587?text=Halo%20kak%2C%20mau%20pesan%20Caff%C3%A8%20Americano" target="_blank" class="text-xs bg-street-800 hover:bg-volt hover:text-street-950 text-white px-3 py-1.5 rounded transition">
+                            ORDER →
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="bg-street-900 border border-street-800 rounded-xl overflow-hidden p-4 flex flex-col justify-between group hover:border-volt transition">
+                    <div>
+                        <div class="relative rounded-lg overflow-hidden h-52 bg-street-950 mb-4">
+                            <img src="images/classic-cheesecake.jpg" alt="Classic Cheesecake" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <span class="absolute top-2.5 left-2.5 bg-volt text-street-950 font-mono font-bold text-[10px] px-2 py-0.5 rounded">DESSERT</span>
+                        </div>
+                        <h3 class="font-impact text-2xl text-white tracking-wide">CLASSIC CHEESECAKE</h3>
+                        <p class="text-xs text-street-400 mt-1 font-sans leading-relaxed">Krim keju panggang lembut dengan dasar remah biskuit renyah.</p>
+                    </div>
+                    <div class="mt-5 pt-3 border-t border-street-800 flex items-center justify-between font-mono">
+                        <span class="font-bold text-base text-volt">Rp 28.000</span>
+                        <a href="https://wa.me/6289528935587?text=Halo%20kak%2C%20mau%20pesan%20Classic%20Cheesecake" target="_blank" class="text-xs bg-street-800 hover:bg-volt hover:text-street-950 text-white px-3 py-1.5 rounded transition">
+                            ORDER →
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="bg-street-900 border border-street-800 rounded-xl overflow-hidden p-4 flex flex-col justify-between group hover:border-volt transition">
+                    <div>
+                        <div class="relative rounded-lg overflow-hidden h-52 bg-street-950 mb-4">
+                            <img src="https://images.unsplash.com/photo-1562376552-0d160a2f238d?auto=format&fit=crop&w=600&q=80" alt="Waffle" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <span class="absolute top-2.5 left-2.5 bg-volt text-street-950 font-mono font-bold text-[10px] px-2 py-0.5 rounded">CRISPY</span>
+                        </div>
+                        <h3 class="font-impact text-2xl text-white tracking-wide">BELGIAN WAFFLE</h3>
+                        <p class="text-xs text-street-400 mt-1 font-sans leading-relaxed">Waffle renyah bertabur sirup maple alami atau lelehan cokelat murni.</p>
+                    </div>
+                    <div class="mt-5 pt-3 border-t border-street-800 flex items-center justify-between font-mono">
+                        <span class="font-bold text-base text-volt">Rp 25.000</span>
+                        <a href="https://wa.me/6289528935587?text=Halo%20kak%2C%20mau%20pesan%20Belgian%20Waffle" target="_blank" class="text-xs bg-street-800 hover:bg-volt hover:text-street-950 text-white px-3 py-1.5 rounded transition">
+                            ORDER →
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="bg-street-900 border border-street-800 rounded-xl overflow-hidden p-4 flex flex-col justify-between group hover:border-volt transition">
+                    <div>
+                        <div class="relative rounded-lg overflow-hidden h-52 bg-street-950 mb-4">
+                            <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=600&q=80" alt="Croissant" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <span class="absolute top-2.5 left-2.5 bg-volt text-street-950 font-mono font-bold text-[10px] px-2 py-0.5 rounded">BAKED</span>
+                        </div>
+                        <h3 class="font-impact text-2xl text-white tracking-wide">CHOCO CROISSANT</h3>
+                        <p class="text-xs text-street-400 mt-1 font-sans leading-relaxed">Pastry mentega Prancis dengan isian cokelat batangan lumer.</p>
+                    </div>
+                    <div class="mt-5 pt-3 border-t border-street-800 flex items-center justify-between font-mono">
+                        <span class="font-bold text-base text-volt">Rp 24.000</span>
+                        <a href="https://wa.me/6289528935587?text=Halo%20kak%2C%20mau%20pesan%20Chocolate%20Croissant" target="_blank" class="text-xs bg-street-800 hover:bg-volt hover:text-street-950 text-white px-3 py-1.5 rounded transition">
+                            ORDER →
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. SECTION STREET ZINE - ARTIKEL & TIPS -->
+    <section class="py-20 sm:py-24 border-b border-street-800">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-12">
+                <div>
+                    <span class="text-xs font-mono text-volt uppercase tracking-widest">STREET ZINE</span>
+                    <h2 class="font-impact text-4xl sm:text-5xl text-white tracking-wide uppercase mt-1">
+                        CERITA DARI BALIK MEJA KOPI
+                    </h2>
+                </div>
+                <div class="mt-4 sm:mt-0 font-mono text-xs">
+                    <a href="blog.html" class="text-volt hover:underline flex items-center gap-1">
+                        <span>BACA SEMUA ZINE</span>
+                        <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <article class="bg-street-900 border border-street-800 rounded-xl overflow-hidden group hover:border-volt transition">
+                    <div class="h-52 overflow-hidden bg-street-950">
+                        <img src="https://images.unsplash.com/photo-1534778101976-62847782c213?auto=format&fit=crop&w=600&q=80" alt="Senja Bersama Kopi" class="w-full h-full object-cover group-hover:scale-105 transition duration-500 filter contrast-105">
+                    </div>
+                    <div class="p-5 space-y-2">
+                        <span class="text-[11px] font-mono text-volt uppercase">#LIFESTYLE • 01 NOV 2026</span>
+                        <h3 class="font-impact text-2xl text-white tracking-wide group-hover:text-volt transition">
+                            <a href="blog.html">MENIKMATI SENJA DENGAN SIGNATURE COFFEE</a>
+                        </h3>
+                        <p class="text-xs text-street-400 font-sans leading-relaxed line-clamp-2">
+                            Aroma tebal espresso dan nuansa santai saat matahari terbenam untuk reset pikiran.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="bg-street-900 border border-street-800 rounded-xl overflow-hidden group hover:border-volt transition">
+                    <div class="h-52 overflow-hidden bg-street-950">
+                        <img src="https://images.unsplash.com/photo-1444418776041-9c7e33cc5a9c?auto=format&fit=crop&w=600&q=80" alt="Tips WFC" class="w-full h-full object-cover group-hover:scale-105 transition duration-500 filter contrast-105">
+                    </div>
+                    <div class="p-5 space-y-2">
+                        <span class="text-[11px] font-mono text-volt uppercase">#WFC • 01 NOV 2026</span>
+                        <h3 class="font-impact text-2xl text-white tracking-wide group-hover:text-volt transition">
+                            <a href="blog.html">TIPS FOKUS KERJA DARI KAFE (WFC)</a>
+                        </h3>
+                        <p class="text-xs text-street-400 font-sans leading-relaxed line-clamp-2">
+                            Pilih meja dekat colokan, manfaatkan WiFi 100 Mbps, dan pasangkan dengan Americano.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="bg-street-900 border border-street-800 rounded-xl overflow-hidden group">
+                    <div class="h-52 overflow-hidden bg-street-950">
+                        <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=600&q=80" alt="Biji Kopi" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="p-5 space-y-2">
+                        <span class="text-[11px] font-mono text-volt uppercase">#BEANS • 01 NOV 2026</span>
+                        <h3 class="font-impact text-2xl text-white tracking-wide group-hover:text-volt transition">
+                            <a href="blog.html">MENGAPA BIJI KOPI SPECIALTY ADALAH KUNCI</a>
+                        </h3>
+                        <p class="text-xs text-street-400 font-sans leading-relaxed line-clamp-2">
+                            Perjalanan biji kopi Nusantara terpilih dari lereng pegunungan hingga diseduh barista.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. URBAN FOOTER -->
+    <footer class="bg-street-950 text-street-400 pt-16 pb-12 border-t border-street-800 font-mono text-xs">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-street-800">
+                
+                <div class="md:col-span-5 space-y-4">
+                    <div class="flex items-center gap-2">
+                        <span class="w-8 h-8 rounded bg-volt text-street-950 font-impact text-xl flex items-center justify-center">Y</span>
+                        <span class="font-impact text-2xl text-white tracking-wider">YULG COFFEE</span>
+                    </div>
+                    <p class="text-street-500 font-sans text-xs sm:text-sm max-w-sm leading-relaxed">
+                        Urban coffee hub yang menggabungkan cita rasa biji kopi specialty dengan kultur jalanan, musik, dan ruang kreatif.
+                    </p>
+                    <div class="flex items-center gap-3 pt-2">
+                        <a href="https://www.instagram.com/yar.coffee_" target="_blank" class="w-8 h-8 rounded bg-street-900 border border-street-800 flex items-center justify-center text-street-300 hover:text-volt hover:border-volt transition">
+                            <i data-lucide="instagram" class="w-4 h-4"></i>
+                        </a>
+                        <a href="https://wa.me/6289528935587" target="_blank" class="w-8 h-8 rounded bg-street-900 border border-street-800 flex items-center justify-center text-street-300 hover:text-volt hover:border-volt transition">
+                            <i data-lucide="message-circle" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="md:col-span-4 space-y-2">
+                    <span class="text-volt font-bold uppercase tracking-wider block mb-3">SPOT LOCATION & HOURS</span>
+                    <p class="text-street-300">Jl. Yulg Coffee No. 123, Jakarta, Indonesia</p>
+                    <p class="text-street-400">Senin – Jumat: <span class="text-white">08:00 – 22:00 WIB</span></p>
+                    <p class="text-street-400">Sabtu – Minggu: <span class="text-white">08:00 – 23:00 WIB</span></p>
+                    <p class="pt-2 text-street-500">Helpline: <a href="tel:6289528935587" class="text-volt hover:underline">+62 895-2893-5587</a></p>
+                </div>
+
+                <div class="md:col-span-3 space-y-2">
+                    <span class="text-volt font-bold uppercase tracking-wider block mb-3">QUICK NAVIGATION</span>
+                    <ul class="space-y-1.5 text-street-400">
+                        <li><a href="index.html" class="hover:text-white transition">[01] Home</a></li>
+                        <li><a href="about.html" class="hover:text-white transition">[02] About & Vibe</a></li>
+                        <li><a href="menu.html" class="hover:text-white transition">[03] Menu Drops</a></li>
+                        <li><a href="blog.html" class="hover:text-white transition">[04] Street Zine</a></li>
+                        <li><a href="kemitraan.html" class="hover:text-white transition">[05] Franchise</a></li>
+                        <li><a href="kontak.html" class="hover:text-white transition">[06] Spot & Map</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-street-600 text-[11px]">
+                <p>&copy; 2026 YULG COFFEE. ALL RIGHTS RESERVED.</p>
+                <p class="font-graffiti text-street-500 text-sm">#NeverStopBrewing</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- URBAN FLOATING WHATSAPP BUTTON (Volt Accent) -->
+    <a href="https://wa.me/6289528935587?text=Halo%20kak%2C%20saya%20mau%20pesan%20kopi%20YULG" target="_blank" rel="noopener noreferrer" class="fixed bottom-6 right-6 z-40 bg-volt hover:bg-white text-street-950 font-mono font-bold text-xs uppercase px-4 py-2.5 rounded-md shadow-[0_0_20px_rgba(212,255,0,0.4)] flex items-center gap-2 transition duration-200 hover:scale-105 border border-black">
+        <i data-lucide="message-circle" class="w-4 h-4 fill-current"></i>
+        <span>CHAT BARISTA</span>
+    </a>
+
+    <!-- SCRIPT -->
+    <script>
+        lucide.createIcons();
+
+        // Mobile drawer
+        const hamburgerBtn = document.getElementById('hamburgerBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        hamburgerBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Search modal
+        const openSearchBtn = document.getElementById('openSearchBtn');
+        const mobileSearchBtn = document.getElementById('mobileSearchBtn');
+        const closeSearchBtn = document.getElementById('closeSearchBtn');
+        const searchModal = document.getElementById('searchModal');
+        const searchInput = document.getElementById('searchInput');
+        const searchResults = document.getElementById('searchResults');
+
+        const menuItems = [
+            { name: "Caffè Americano", price: "Rp 22.000", desc: "Double shot espresso murni" },
+            { name: "Classic Cheesecake", price: "Rp 28.000", desc: "Krim keju panggang lembut" },
+            { name: "Belgian Waffle", price: "Rp 25.000", desc: "Waffle renyah sirup maple" },
+            { name: "Choco Croissant", price: "Rp 24.000", desc: "Pastry mentega cokelat lumer" },
+            { name: "Signature Latte", price: "Rp 26.000", desc: "Espresso susu karamel aren" }
+        ];
+
+        function renderResults(q = "") {
+            searchResults.innerHTML = "";
+            const filtered = menuItems.filter(i => i.name.toLowerCase().includes(q.toLowerCase()));
+            if (filtered.length === 0) {
+                searchResults.innerHTML = `<div class="py-4 text-center text-xs text-street-500 font-mono">ITEM TIDAK DITEMUKAN.</div>`;
+                return;
+            }
+            filtered.forEach(item => {
+                const row = document.createElement('div');
+                row.className = "py-3 flex items-center justify-between hover:bg-street-850 px-2 rounded";
+                row.innerHTML = `
+                    <div>
+                        <span class="font-bold text-white block">${item.name}</span>
+                        <span class="text-xs text-street-400">${item.desc}</span>
+                    </div>
+                    <div class="text-right">
+                        <span class="text-xs font-bold text-volt block">${item.price}</span>
+                        <a href="https://wa.me/6289528935587?text=Halo%20kak%2C%20mau%20pesan%20${encodeURIComponent(item.name)}" target="_blank" class="text-[11px] text-street-400 hover:text-white underline">ORDER</a>
+                    </div>
+                `;
+                searchResults.appendChild(row);
+            });
+        }
+
+        const openSearch = () => {
+            searchModal.classList.remove('hidden');
+            searchModal.classList.add('flex');
+            searchInput.focus();
+            renderResults("");
+        };
+        const closeSearch = () => {
+            searchModal.classList.add('hidden');
+            searchModal.classList.remove('flex');
+            searchInput.value = "";
+        };
+
+        if (openSearchBtn) openSearchBtn.addEventListener('click', openSearch);
+        if (mobileSearchBtn) mobileSearchBtn.addEventListener('click', openSearch);
+        if (closeSearchBtn) closeSearchBtn.addEventListener('click', closeSearch);
+        searchInput.addEventListener('input', (e) => renderResults(e.target.value));
+        searchModal.addEventListener('click', (e) => {
+            if (e.target === searchModal) closeSearch();
+        });
+    </script>
+</body>
+</html>
