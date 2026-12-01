@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE SPOT & RESERVATION - YULG COFFEE</title>
+    <meta name="description" content="Lokasi kedai YULG Coffee, jam operasional, dan reservasi meja santai atau WFC melalui WhatsApp.">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23CCFF00'><path d='M2 21h18v-2H2v2zm3-4h10c2.76 0 5-2.24 5-5V7c0-.55-.45-1-1-1h-1V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v10c0 2.21 1.79 4 4 4zm14-8h-1V8h1v3zM5 5h9v10H5V5z'/></svg>">
+
+    <!-- Google Fonts: Permanent Marker, Space Grotesk, Bebas Neue -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Permanent+Marker&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        street: {
+                            950: '#0A0A0C',
+                            900: '#111114',
+                            850: '#17171C',
+                            800: '#202026',
+                            700: '#2D2D36',
+                            600: '#42424E',
+                            400: '#7B7B8D',
+                            200: '#C2C2CE',
+                        },
+                        volt: '#D4FF00',
+                        chalk: '#F4F4F6',
+                    },
+                    fontFamily: {
+                        sans: ['"Space Grotesk"', '"Plus Jakarta Sans"', 'sans-serif'],
+                        graffiti: ['"Permanent Marker"', 'cursive'],
+                        impact: ['"Bebas Neue"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-street-950 text-chalk font-sans antialiased selection:bg-volt selection:text-street-950">
+
+    <!-- HEADER -->
+    <header class="sticky top-0 z-40 bg-street-950/90 backdrop-blur-md border-b border-street-800">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+            <div class="flex items-center justify-between h-20">
+                <a href="index.html" class="flex items-center gap-3 group">
+                    <span class="w-10 h-10 rounded-lg bg-volt text-street-950 font-impact text-2xl flex items-center justify-center transform -rotate-3 group-hover:rotate-0 transition duration-300">
+                        Y
+                    </span>
+                    <div class="flex flex-col">
+                        <div class="flex items-center gap-1.5">
+                            <span class="font-impact text-2xl tracking-wider text-white">YULG</span>
+                            <span class="font-graffiti text-volt text-sm -rotate-3 inline-block">COFFEE</span>
+                        </div>
+                        <span class="text-[9px] uppercase tracking-[0.25em] text-street-400 font-mono -mt-1">
+                            STREET CULTURE • 2026
+                        </span>
+                    </div>
+                </a>
+
+                <nav class="hidden md:flex items-center gap-7 text-xs font-mono tracking-wider uppercase">
+                    <a href="index.html" class="text-street-400 hover:text-white transition">HOME</a>
+                    <a href="about.html" class="text-street-400 hover:text-white transition">ABOUT</a>
+                    <a href="menu.html" class="text-street-400 hover:text-white transition">MENU</a>
+                    <a href="blog.html" class="text-street-400 hover:text-white transition">ZINE</a>
+                    <a href="kemitraan.html" class="text-street-400 hover:text-white transition">FRANCHISE</a>
+                    <a href="kontak.html" class="text-volt font-bold">SPOT</a>
+                </nav>
+
+                <div class="flex items-center gap-3">
+                    <a href="https://wa.me/6289528935587" target="_blank" class="bg-volt hover:bg-white text-street-950 font-mono font-bold px-4 py-2 rounded text-xs uppercase transition">
+                        CHAT BARISTA
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO HEADER -->
+    <section class="py-14 sm:py-16 border-b border-street-800 bg-street-900/40 relative">
+        <div class="max-w-3xl mx-auto px-5 text-center">
+            <span class="text-xs font-mono text-volt uppercase tracking-widest">LOCATE & PULL UP</span>
+            <h1 class="font-impact text-4xl sm:text-6xl text-white uppercase tracking-wider mt-2 mb-3">
+                THE SPOT - LOKASI & RESERVASI
+            </h1>
+            <p class="text-street-400 text-sm sm:text-base font-sans max-w-lg mx-auto leading-relaxed">
+                Mau WFC seharian, kumpul komunitas, atau meeting kreatif? Cek lokasi dan amankan meja Anda terlebih dahulu.
+            </p>
+        </div>
+    </section>
+
+    <!-- MAIN CONTACT CONTENT -->
+    <main class="max-w-7xl mx-auto px-5 sm:px-8 py-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 font-mono">
+            
+            <!-- Left: Info & Map -->
+            <div class="lg:col-span-5 space-y-6">
+                
+                <div class="bg-street-900 rounded-xl p-6 border border-street-800 space-y-5 text-xs">
+                    <div>
+                        <span class="text-[10px] text-volt uppercase tracking-widest block mb-1">MAIN SPOT ADDRESS</span>
+                        <p class="font-bold text-white text-sm">Jl. Yulg Coffee No. 123, Jakarta, Indonesia</p>
+                        <p class="text-street-400 mt-1 font-sans">Kawasan strategis dekat perkantoran & kampus. Parkir motor & mobil luas.</p>
+                    </div>
+
+                    <div class="pt-4 border-t border-street-800">
+                        <span class="text-[10px] text-volt uppercase tracking-widest block mb-1">OPENING HOURS</span>
+                        <p class="text-street-300">Senin – Jumat: <span class="text-white font-bold">08:00 – 22:00 WIB</span></p>
+                        <p class="text-street-300">Sabtu – Minggu: <span class="text-white font-bold">08:00 – 23:00 WIB</span></p>
+                    </div>
+
+                    <div class="pt-4 border-t border-street-800">
+                        <span class="text-[10px] text-volt uppercase tracking-widest block mb-1">DIRECT HOTLINE</span>
+                        <a href="tel:6289528935587" class="text-white hover:text-volt block text-sm font-bold">+62 895-2893-5587</a>
+                        <a href="https://www.instagram.com/yar.coffee_" target="_blank" class="text-street-400 hover:text-pink-400 block mt-1">Instagram: @yar.coffee_</a>
+                    </div>
+                </div>
+
+                <!-- Map Frame -->
+                <div class="rounded-xl overflow-hidden border border-street-800 bg-street-900 h-64 filter invert-[90%] hue-rotate-180">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126920.2831804705!2d106.759478!3d-6.2297465!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f3e499999999%3A0x123456789!2sJakarta!5e0!3m2!1sid!2sid!4v1600000000000!5m2!1sid!2sid" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+
+            </div>
+
+            <!-- Right: Reservation Form -->
+            <div class="lg:col-span-7">
+                <div class="bg-street-900 rounded-2xl p-8 border border-street-800 shadow-2xl">
+                    <div class="mb-6">
+                        <span class="text-xs text-volt uppercase tracking-widest">BOOK YOUR SEAT</span>
+                        <h2 class="font-impact text-3xl sm:text-4xl text-white uppercase mt-1">
+                            RESERVASI MEJA & SPOT WFC
+                        </h2>
+                        <p class="text-xs text-street-400 font-sans mt-1">
+                            Pastikan ketersediaan tempat duduk, stopkontak, dan koneksi WiFi sebelum tiba di kedai.
+                        </p>
+                    </div>
+
+                    <form id="reservationForm" class="space-y-4 text-xs">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-street-300 uppercase mb-1">NAMA LENGKAP</label>
+                                <input type="text" id="resName" required placeholder="Nama Anda" class="w-full px-3 py-2.5 rounded border border-street-700 bg-street-950 text-white focus:outline-none focus:border-volt">
+                            </div>
+                            <div>
+                                <label class="block text-street-300 uppercase mb-1">NO. WHATSAPP</label>
+                                <input type="tel" id="resPhone" required placeholder="08xxxxxxxxxx" class="w-full px-3 py-2.5 rounded border border-street-700 bg-street-950 text-white focus:outline-none focus:border-volt">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                            <div>
+                                <label class="block text-street-300 uppercase mb-1">TANGGAL</label>
+                                <input type="date" id="resDate" required class="w-full px-3 py-2.5 rounded border border-street-700 bg-street-950 text-white focus:outline-none focus:border-volt">
+                            </div>
+                            <div>
+                                <label class="block text-street-300 uppercase mb-1">WAKTU / JAM</label>
+                                <input type="time" id="resTime" required class="w-full px-3 py-2.5 rounded border border-street-700 bg-street-950 text-white focus:outline-none focus:border-volt">
+                            </div>
+                            <div>
+                                <label class="block text-street-300 uppercase mb-1">JUMLAH ORANG</label>
+                                <select id="resGuests" class="w-full px-3 py-2.5 rounded border border-street-700 bg-street-950 text-white focus:outline-none focus:border-volt">
+                                    <option value="1 Orang (Solo WFC)">1 Orang (Solo WFC)</option>
+                                    <option value="2 Orang">2 Orang</option>
+                                    <option value="3 - 4 Orang">3 - 4 Orang</option>
+                                    <option value="5+ Orang (Meeting / Skena)">5+ Orang</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-street-300 uppercase mb-1">PILIHAN AREA</label>
+                                <select id="resArea" class="w-full px-3 py-2.5 rounded border border-street-700 bg-street-950 text-white focus:outline-none focus:border-volt">
+                                    <option value="Indoor AC (No-Smoking, Colokan)">Indoor AC (Non-Smoking, Power Outlets)</option>
+                                    <option value="Outdoor Alley (Smoking Area)">Outdoor Graffiti Alley (Smoking Area)</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-street-300 uppercase mb-1">TUJUAN</label>
+                                <select id="resPurpose" class="w-full px-3 py-2.5 rounded border border-street-700 bg-street-950 text-white focus:outline-none focus:border-volt">
+                                    <option value="WFC / Bekerja">Work From Cafe (WFC)</option>
+                                    <option value="Nongkrong Santai">Hangout / Skena</option>
+                                    <option value="Meeting Bisnis">Meeting Kerja</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-street-300 uppercase mb-1">CATATAN KHUSUS (OPSIONAL)</label>
+                            <textarea id="resNotes" rows="2" placeholder="Meja dekat colokan, pre-order drip, dll." class="w-full px-3 py-2.5 rounded border border-street-700 bg-street-950 text-white focus:outline-none focus:border-volt font-sans"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full py-3.5 bg-volt hover:bg-white text-street-950 font-bold rounded uppercase transition shadow-[0_0_15px_rgba(212,255,0,0.3)]">
+                            CONFIRM SPOT VIA WHATSAPP
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-street-950 text-street-400 pt-16 pb-12 border-t border-street-800 font-mono text-xs">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 text-center sm:text-left sm:flex sm:justify-between items-center text-street-500">
+            <p>&copy; 2026 YULG COFFEE • ALL RIGHTS RESERVED.</p>
+            <div class="mt-3 sm:mt-0 flex justify-center sm:justify-start gap-4 text-street-400">
+                <a href="index.html" class="hover:text-white">Home</a>
+                <a href="about.html" class="hover:text-white">About</a>
+                <a href="menu.html" class="hover:text-white">Menu</a>
+                <a href="blog.html" class="hover:text-white">Zine</a>
+                <a href="kontak.html" class="hover:text-white">Spot</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+        const today = new Date().toISOString().split('T')[0];
+        document.getElementById('resDate').min = today;
+        document.getElementById('resDate').value = today;
+
+        document.getElementById('reservationForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const name = document.getElementById('resName').value.trim();
+            const phone = document.getElementById('resPhone').value.trim();
+            const date = document.getElementById('resDate').value;
+            const time = document.getElementById('resTime').value;
+            const guests = document.getElementById('resGuests').value;
+            const area = document.getElementById('resArea').value;
+            const purpose = document.getElementById('resPurpose').value;
+            const notes = document.getElementById('resNotes').value.trim() || "-";
+
+            const waText = 
+`⚡ *SPOT RESERVATION - YULG COFFEE* ⚡
+Name: ${name}
+Phone: ${phone}
+Date: ${date} (${time} WIB)
+Guests: ${guests}
+Area: ${area}
+Purpose: ${purpose}
+Notes: ${notes}
+Looking forward to pulling up! ☕`;
+
+            const encoded = encodeURIComponent(waText);
+            window.open(`https://wa.me/6289528935587?text=${encoded}`, '_blank');
+        });
+    </script>
+</body>
+</html>
